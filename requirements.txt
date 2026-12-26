@@ -1,0 +1,7 @@
+openai==3.76.1
+qdrant-client==1.21.0
+pypdf==7.4.2
+beautifulsoup4==4.15.0
+python-docx==1.2.0
+python-dotenv==1.2.5
+streamlit==1.69.0
